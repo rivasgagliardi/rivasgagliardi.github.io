@@ -6,8 +6,7 @@ nav: false
 ---
 
 
-**Angaben gemäß § 5 TMG**
-
+**Angaben gemäß § 5 DDG**
 
 Laura Rivas Gagliardi<br>
 Portugiesisch-Brasilianisches Institut der Universität zu Köln<br>
