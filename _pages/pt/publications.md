@@ -70,7 +70,8 @@ document.addEventListener('DOMContentLoaded', function () {
     '5. Übersetzungen': '5. Traduções',
     '6. Besprechungen': '6. Resenhas',
     '7. Lexikonartikel': '7. Verbetes de dicionário',
-    '8. Interviews': '8. Entrevistas'
+    '8. Interviews': '8. Entrevistas',
+    '9. Presse': '9. Imprensa'
   };
   document.querySelectorAll('.publications h2.bibliography').forEach(function (h2) {
     var t = h2.textContent.trim();
