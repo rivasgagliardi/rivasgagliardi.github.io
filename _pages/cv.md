@@ -501,6 +501,11 @@ document.addEventListener('DOMContentLoaded', function () {
 ## Mitgliedschaften
 
 <div class="cv-item">
+  <div class="cv-date">seit 12/2026</div>
+  <div class="cv-title">2. Mitglied der Kulturwissenschaftlichen Gesellschaft e. V.</div>
+</div>
+
+<div class="cv-item">
   <div class="cv-date">seit 2026</div>
   <div class="cv-title">1. Mitglied der Gesellschaft für Exilforschung e.V.</div>
 </div>
