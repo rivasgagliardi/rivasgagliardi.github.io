@@ -511,6 +511,11 @@ document.addEventListener('DOMContentLoaded', function () {
 ## Memberships
 
 <div class="cv-item">
+  <div class="cv-date">since 12/2026</div>
+  <div class="cv-title">2. Member, Kulturwissenschaftliche Gesellschaft (Society for Cultural Studies)</div>
+</div>
+
+<div class="cv-item">
   <div class="cv-date">since 2026</div>
   <div class="cv-title">1. Member, Gesellschaft für Exilforschung (Society for Exile Studies)</div>
 </div>
