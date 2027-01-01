@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /en/projects/frauenbilder/
-Hardiesse, libertà, licencia. The Conditions of Women’s Speech in Marguerite de Navarre, Moderata Fonte and María de Zayas
+title: Hardiesse, libertà, licencia. The Conditions of Women’s Speech in Marguerite de Navarre, Moderata Fonte and María de Zayas
 nav: false
 ---
 <link rel="stylesheet" href="/assets/css/custom.css">
