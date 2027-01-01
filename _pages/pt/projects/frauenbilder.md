@@ -32,7 +32,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
 Como uma mulher chegava à palavra na primeira modernidade, e que conhecimento nascia dessa fala? Persigo essa pergunta no *Heptaméron* (1559) de Marguerite de Navarre, no diálogo *Il merito delle donne* (1600) de Moderata Fonte e nas duas coletâneas de novelas de María de Zayas, as *Novelas amorosas y ejemplares* (1637) e os *Desengaños amorosos* (1647). As autoras escrevem em contextos históricos, culturais e sociais diferentes: na França do Renascimento, na República de Veneza, na Espanha do século XVII. Suas obras têm, contudo, uma forma em comum: em todas, um grupo se reúne para conversar, com regras para quem fala, quem escuta e quem julga.
 
-Três abordagens se articulam em minha análise: a semântica histórica das palavras *hardiesse*, *libertà* e *licencia*, que dão título ao projeto, a narratologia dessa conversa e a leitura das figuras femininas secundárias, nas quais se medem o alcance e o limite desse conhecimento feminino encenado.
+Três abordagens se articulam em minha análise: a semântica histórica das palavras *hardiesse*, *libertà* e *licencia*, que dão título ao projeto, a narratologia dessa conversa e a leitura das figuras femininas secundárias, nas quais se medem o alcance e o limite desse conhecimento feminino em cena.
+
+O projeto nasceu dos meus cursos sobre personagens femininas no romance do século XIX.
 
 **Disciplinas ministradas**
 
