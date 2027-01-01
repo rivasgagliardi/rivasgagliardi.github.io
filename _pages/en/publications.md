@@ -70,7 +70,8 @@ document.addEventListener('DOMContentLoaded', function () {
     '5. Übersetzungen': '5. Translations',
     '6. Besprechungen': '6. Reviews',
     '7. Lexikonartikel': '7. Encyclopedia Entries',
-    '8. Interviews': '8. Interviews'
+    '8. Interviews': '8. Interviews',
+    '9. Presse': '9. Press'
   };
   document.querySelectorAll('.publications h2.bibliography').forEach(function (h2) {
     var t = h2.textContent.trim();
