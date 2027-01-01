@@ -19,6 +19,8 @@ Wie kommt eine Frau in der Frühen Neuzeit zum Wort, und was für ein Wissen ent
 
 Drei Zugänge greifen in meiner Analyse ineinander: die historische Semantik der Wörter *hardiesse*, *libertà* und *licencia*, die dem Projekt den Titel geben, die Narratologie der Gesprächsrunde und die Lektüre der weiblichen Nebenfiguren, an denen Reichweite und Grenze des inszenierten Frauenwissens ablesbar werden.
 
+Hervorgegangen ist das Vorhaben aus meinen Lehrveranstaltungen zu Frauenfiguren im Roman des 19. Jahrhunderts.
+
 **Lehrveranstaltungen**
 
 - SoSe 2026, Hauptseminar: Romane von Frauen aus dem 19. Jahrhundert: Sand, Caballero und Lopes de Almeida (UzK)
