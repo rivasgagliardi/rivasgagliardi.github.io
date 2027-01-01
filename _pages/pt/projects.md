@@ -23,8 +23,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <h2 class="section-label">Projeto de Habilitation</h2>
 <div class="projects-grid">
   <div class="card">
-      <a href="/pt/projects/frauenbilder/"><h3>Licentia. Fala feminina e saber crítico em Marguerite de Navarre e María de Zayas</h3></a>
-    <p>Universidade de Colônia, desde 2024</p>
+      <a href="/pt/projects/frauenbilder/"><h3>Hardiesse, libertà, licencia. Condições da fala feminina em Marguerite de Navarre, Moderata Fonte e María de Zayas</h3></a>
+    <p>Desde 2024</p>
   </div>
 </div>
 <h2 class="section-label">Projetos de pesquisa</h2>
