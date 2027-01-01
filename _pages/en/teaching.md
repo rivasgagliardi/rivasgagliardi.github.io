@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </div>
 <div class="course-card">
   <h3>Romane von Frauen aus dem 19. Jahrhundert - Sand, Caballero und Lopes de Almeida</h3>
-  <div class="course-meta">Summer semester · University of Cologne</div>
+  <div class="course-meta">Summer semester 2026 · University of Cologne</div>
   <p class="course-desc">Advanced seminar on nineteenth-century women authors and their contribution to the literary discourse of the period.</p>
 </div>
 <h2 class="year-label">2025</h2>
@@ -51,13 +51,13 @@ document.addEventListener('DOMContentLoaded', function () {
 </div>
 <div class="course-card">
   <h3>Der Realismus bei Eça de Queirós, Émile Zola und Pardo Bazán</h3>
-  <div class="course-meta">Summer semester · University of Cologne</div>
+  <div class="course-meta">Summer semester 2025 · University of Cologne</div>
   <p class="course-desc">Introductory seminar on comparative Realism in Portuguese, French, and Spanish literature.</p>
 </div>
 <h2 class="year-label">2024</h2>
 <div class="course-card">
   <h3>Kino Latino</h3>
-  <div class="course-meta">Summer semester · with Dr. Janek Scholz · University of Cologne</div>
+  <div class="course-meta">Summer semester 2024 · with Dr. Janek Scholz · University of Cologne</div>
   <p class="course-desc">Seminar on Latin American cinema in dialogue with literature and society.</p>
 </div>
 <div class="course-card">
@@ -78,6 +78,6 @@ document.addEventListener('DOMContentLoaded', function () {
 <h2 class="year-label">2020</h2>
 <div class="course-card">
   <h3>História literária e ideologia no século XIX</h3>
-  <div class="course-meta">Summer semester · University of São Paulo</div>
+  <div class="course-meta">Summer semester 2020 · University of São Paulo</div>
   <p class="course-desc">Advanced seminar on the ideological dimension of literary historiography in the nineteenth century.</p>
 </div>
