@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /pt/projects/frauenbilder/
-title: Licentia. Fala feminina e saber crítico em Marguerite de Navarre e María de Zayas
+title: Hardiesse, libertà, licencia. Condições da fala feminina em Marguerite de Navarre, Moderata Fonte e María de Zayas
 nav: false
 ---
 <link rel="stylesheet" href="/assets/css/custom.css">
