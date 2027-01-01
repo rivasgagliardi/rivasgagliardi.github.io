@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 Wie kommt eine Frau in der Frühen Neuzeit zum Wort, und was für ein Wissen entsteht dort, wo sie es ergreift? Ich verfolge diese Frage am *Heptaméron* (1559) der Marguerite de Navarre, am Dialog *Il merito delle donne* (1600) der Moderata Fonte und an den beiden Novellensammlungen der María de Zayas, den *Novelas amorosas y ejemplares* (1637) und den *Desengaños amorosos* (1647). Die Autorinnen schreiben in verschiedenen historischen, kulturellen und sozialen Kontexten: im Frankreich der Renaissance, in der Republik Venedig, im Spanien des 17. Jahrhunderts. Ihre Werke haben jedoch eine Form gemeinsam: In allen kommt eine gesellige Runde zusammen, in der geregelt ist, wer spricht, wer zuhört und wer urteilt.
 
-Drei Zugänge greifen in meiner Analyse ineinander: die historische Semantik der Wörter *hardiesse*, *libertà* und *licencia*, die dem Projekt den Titel geben, die Narratologie der Gesprächsrunde und a Lektüre der weiblichen Nebenfiguren, an denen Reichweite und Grenze des inszenierten Frauenwissens ablesbar werden.
+Drei Zugänge greifen in meiner Analyse ineinander: die historische Semantik der Wörter *hardiesse*, *libertà* und *licencia*, die dem Projekt den Titel geben, die Narratologie der Gesprächsrunde und die Lektüre der weiblichen Nebenfiguren, an denen Reichweite und Grenze des inszenierten Frauenwissens ablesbar werden.
 
 **Lehrveranstaltungen**
 
