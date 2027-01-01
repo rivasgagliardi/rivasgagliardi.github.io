@@ -94,7 +94,11 @@ document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('.news-title').forEach(function (a) {
     a.textContent = a.textContent.replace('Vortrag', 'Talk').replace('Tagung', 'Conference');
   });
-
+  document.querySelectorAll('.news-title').forEach(function (a) {
+    if (a.textContent.indexOf('Tragödie im Hörsaal') !== -1) {
+      a.textContent = 'Anatol Rosenfeld, “Tragödie im Hörsaal”: Portuguese translation and commentary, Folha de S.Paulo, Ilustríssima';
+    }
+  });
   var pubSection = document.querySelector('.publications');
   if (pubSection) {
     var pubWalker = document.createTreeWalker(pubSection, NodeFilter.SHOW_TEXT);
