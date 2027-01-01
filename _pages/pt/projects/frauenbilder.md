@@ -28,11 +28,11 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
 
-**Universidade de Colônia, desde 2024**
+**Desde 2024**
 
-Como uma mulher chegava à palavra na primeira modernidade, e que conhecimento nascia dessa fala? É a pergunta que orienta o projeto, dedicado às coletâneas de novelas com narrativa-moldura: obras que encenam o próprio narrar como fala em sociedade, com regras para quem narra, quem escuta e quem julga. No centro estão o *Heptaméron* (1559) de Marguerite de Navarre e as duas coletâneas de María de Zayas: as *Novelas amorosas y ejemplares* (1637) e os *Desengaños amorosos* (1647). Marguerite de Navarre (1492–1549), rainha de Navarra e irmã de Francisco I da França, deixou o *Heptaméron* inacabado, publicado postumamente. De María de Zayas, madrilena do Siglo de Oro, quase nada se sabe além de seus livros, que estiveram entre os mais lidos do século. O termo *licentia*, que dá título ao projeto, designava na época duas coisas: uma liberdade de fala e uma permissão que era preciso obter.
+Como uma mulher chegava à palavra na primeira modernidade, e que conhecimento nascia dessa fala? Persigo essa pergunta no *Heptaméron* (1559) de Marguerite de Navarre, no diálogo *Il merito delle donne* (1600) de Moderata Fonte e nas duas coletâneas de novelas de María de Zayas, as *Novelas amorosas y ejemplares* (1637) e os *Desengaños amorosos* (1647). As autoras escrevem em contextos históricos, culturais e sociais diferentes: na França do Renascimento, na República de Veneza, na Espanha do século XVII. Suas obras têm, contudo, uma forma em comum: em todas, um grupo se reúne para conversar, com regras para quem fala, quem escuta e quem julga.
 
-Três abordagens se articulam em minha análise: a semântica histórica de *licentia*, da tradição retórica aos dicionários da época, a narratologia da moldura, que permite determinar quem escuta e quem fala nesses textos, e a leitura das figuras femininas secundárias, nas quais se medem o alcance e o limite desse conhecimento feminino encenado.
+Três abordagens se articulam em minha análise: a semântica histórica das palavras *hardiesse*, *libertà* e *licencia*, que dão título ao projeto, a narratologia dessa conversa e a leitura das figuras femininas secundárias, nas quais se medem o alcance e o limite desse conhecimento feminino encenado.
 
 **Disciplinas ministradas**
 
