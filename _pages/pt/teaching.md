@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <div class="course-card">
   <h3>Romane von Frauen aus dem 19. Jahrhundert - Sand, Caballero und Lopes de Almeida</h3>
-  <div class="course-meta">Semestre de verão · UzK</div>
+  <div class="course-meta">Semestre de verão 2026 · UzK</div>
   <p class="course-desc">Seminário avançado sobre autoras do século XIX e sua contribuição para o discurso literário da época.</p>
 </div>
 
@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <div class="course-card">
   <h3>Der Realismus bei Eça de Queirós, Émile Zola und Pardo Bazán</h3>
-  <div class="course-meta">Semestre de verão · UzK</div>
+  <div class="course-meta">Semestre de verão 2025 · UzK</div>
   <p class="course-desc">Seminário introdutório sobre o Realismo comparado nas literaturas portuguesa, francesa e espanhola.</p>
 </div>
 
@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <div class="course-card">
   <h3>Kino Latino</h3>
-  <div class="course-meta">Semestre de verão · com Dr. Janek Scholz · UzK</div>
+  <div class="course-meta">Semestre de verão 2024 · com Dr. Janek Scholz · UzK</div>
   <p class="course-desc">Seminário sobre cinema latino-americano em diálogo com a literatura e a sociedade.</p>
 </div>
 
@@ -147,6 +147,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <div class="course-card">
   <h3>História literária e ideologia no século XIX</h3>
-  <div class="course-meta">Semestre de verão · USP</div>
+  <div class="course-meta">Semestre de verão 2020 · USP</div>
   <p class="course-desc">Seminário avançado sobre a dimensão ideológica da historiografia literária no século XIX.</p>
 </div>
