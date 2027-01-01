@@ -16,8 +16,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <h2 class="section-label">Habilitationsprojekt</h2>
 <div class="projects-grid">
   <div class="card">
-    <a href="/projects/1_frauenbilder/"><h3>Licentia. Weibliche Rede und kritisches Wissen bei Marguerite de Navarre und María de Zayas</h3></a>
-    <p>Universität zu Köln, seit 2024</p>
+    <a href="/projects/1_frauenbilder/"><h3>Hardiesse, libertà, licencia. Bedingungen weiblicher Rede bei Marguerite de Navarre, Moderata Fonte und María de Zayas</h3></a>
+    <p>Seit 2024</p>
   </div>
 </div>
 <h2 class="section-label">Forschungsprojekte</h2>
