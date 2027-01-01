@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Licentia. Weibliche Rede und kritisches Wissen bei Marguerite de Navarre und María de Zayas
+title: Hardiesse, libertà, licencia. Bedingungen weiblicher Rede bei Marguerite de Navarre, Moderata Fonte und María de Zayas
 importance: 1
 category: Aktuell
 ---
@@ -13,11 +13,11 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
 
-**Universität zu Köln, seit 2024**
+**Seit 2024**
 
-Wie kommt eine Frau in der Frühen Neuzeit zum Wort, und was für ein Wissen entsteht dort, wo sie es ergreift? Das Projekt verfolgt diese Frage in der Rahmennovellistik: in Sammlungen, die das Erzählen selbst als gesellige Rede inszenieren, mit Regeln dafür, wer erzählt, wer zuhört und wer urteilt. Im Zentrum stehen der *Heptaméron* (1559) Marguerite de Navarres und die beiden Sammlungen der María de Zayas: die *Novelas amorosas y ejemplares* (1637) und die *Desengaños amorosos* (1647). Marguerite de Navarre (1492–1549), Königin von Navarra und Schwester Franz’ I. von Frankreich, hinterließ den *Heptaméron* unvollendet: Er erschien postum. Über María de Zayas, eine Madriderin des Siglo de Oro, ist außer ihren Büchern fast nichts bekannt. Sie gehörten zu den meistgelesenen ihres Jahrhunderts. Der Begriff *licentia*, der dem Projekt den Titel gibt, bezeichnete in der Epoche beides: eine Freiheit der Rede und eine Erlaubnis, die einzuholen war.
+Wie kommt eine Frau in der Frühen Neuzeit zum Wort, und was für ein Wissen entsteht dort, wo sie es ergreift? Ich verfolge diese Frage am *Heptaméron* (1559) der Marguerite de Navarre, am Dialog *Il merito delle donne* (1600) der Moderata Fonte und an den beiden Novellensammlungen der María de Zayas, den *Novelas amorosas y ejemplares* (1637) und den *Desengaños amorosos* (1647). Die Autorinnen schreiben in verschiedenen historischen, kulturellen und sozialen Kontexten: im Frankreich der Renaissance, in der Republik Venedig, im Spanien des 17. Jahrhunderts. Ihre Werke haben jedoch eine Form gemeinsam: In allen kommt eine gesellige Runde zusammen, in der geregelt ist, wer spricht, wer zuhört und wer urteilt.
 
-Drei Zugänge greifen in meiner Analyse ineinander: die historische Semantik der *licentia*, von der rhetorischen Tradition bis zu den Wörterbüchern der Epoche, die Narratologie des Rahmens, die bestimmt, wer in diesen Texten zuhört und wer spricht, und die Lektüre der weiblichen Nebenfiguren, an denen Reichweite und Grenze des inszenierten Frauenwissens ablesbar werden.
+Drei Zugänge greifen in meiner Analyse ineinander: die historische Semantik der Wörter *hardiesse*, *libertà* und *licencia*, die dem Projekt den Titel geben, die Narratologie der Gesprächsrunde und a Lektüre der weiblichen Nebenfiguren, an denen Reichweite und Grenze des inszenierten Frauenwissens ablesbar werden.
 
 **Lehrveranstaltungen**
 
