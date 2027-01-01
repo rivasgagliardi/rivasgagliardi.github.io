@@ -101,6 +101,11 @@ document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('.news-title').forEach(function (a) {
     a.textContent = a.textContent.replace('Vortrag', 'Palestra').replace('Tagung', 'Congresso');
   });
+    document.querySelectorAll('.news-title').forEach(function (a) {
+    if (a.textContent.indexOf('Tragödie im Hörsaal') !== -1) {
+      a.textContent = 'Anatol Rosenfeld, “Tragédia no Anfiteatro”: tradução e comentário, Folha de S.Paulo, Ilustríssima';
+    }
+  });
   var pubSection = document.querySelector('.publications');
   if (pubSection) {
     var pubWalker = document.createTreeWalker(pubSection, NodeFilter.SHOW_TEXT);
