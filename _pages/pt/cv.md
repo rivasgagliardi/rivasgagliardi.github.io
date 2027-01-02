@@ -35,13 +35,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <div class="cv-item">
   <div class="cv-date">09/2024 – 08/2026</div>
-  <div class="cv-title">Pesquisadora (50%)</div>
+  <div class="cv-title">Professora e pesquisadora contratada (Wissenschaftliche Mitarbeiterin, 50%)</div>
   <div class="cv-sub">Instituto Luso-Brasileiro, Universidade de Colônia · Colônia, Alemanha</div>
 </div>
 
 <div class="cv-item">
   <div class="cv-date">09/2021 – 08/2024</div>
-  <div class="cv-title">Pesquisadora (cargo próprio financiado externamente)</div>
+  <div class="cv-title">Professora e pesquisadora contratada, cargo próprio financiado externamente (Wissenschaftliche Mitarbeiterin, Eigene Stelle da DFG) </div>
   <div class="cv-sub">Instituto Luso-Brasileiro, Universidade de Colônia · Colônia, Alemanha</div>
   <ul><li>Financiamento: Deutsche Forschungsgemeinschaft – DFG (German Research Foundation)</li></ul>
 </div>
