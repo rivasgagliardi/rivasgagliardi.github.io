@@ -22,6 +22,10 @@ document.addEventListener('DOMContentLoaded', function () {
 </div>
 <h2 class="section-label">Forschungsprojekte</h2>
 <div class="projects-grid">
+    <div class="card">
+    <a href="/projects/6_rosenfeld/"><h3>Anatol Rosenfelds Berliner Jahre</h3></a>
+    <p>Seit 2023</p>
+</div>
   <div class="card">
     <a href="/projects/2_dfg/"><h3>Neuperspektivierungen nachkolonialer Theorie</h3></a>
     <p>Universität zu Köln, 2021–2024 · Gefördert von der DFG (Eigene Stelle) · <a href="https://gepris.dfg.de/gepris/projekt/459579268">GEPRIS</a></p>
