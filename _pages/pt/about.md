@@ -106,6 +106,13 @@ document.addEventListener('DOMContentLoaded', function () {
       a.textContent = 'Anatol Rosenfeld, “Tragédia no Anfiteatro”: tradução e comentário, Folha de S.Paulo, Ilustríssima';
     }
   });
+    document.querySelectorAll('.news-title').forEach(function (a) {
+    if (a.textContent.indexOf('Folha de S.Paulo') !== -1) {
+      var s = document.createElement('span');
+      s.innerHTML = a.textContent.replace('Folha de S.Paulo, Ilustríssima', '<a href="https://www1.folha.uol.com.br/ilustrissima/2026/12/texto-de-anatol-rosenfeld-inedito-em-portugues-reflete-ascensao-nazista.shtml" target="_blank" rel="noopener">Folha de S.Paulo, Ilustríssima</a>');
+      a.replaceWith(s);
+    }
+  });
   var pubSection = document.querySelector('.publications');
   if (pubSection) {
     var pubWalker = document.createTreeWalker(pubSection, NodeFilter.SHOW_TEXT);
@@ -126,7 +133,7 @@ Meu projeto de Habilitation tem o título provisório [*Hardiesse, libertà, lic
 
 De 2021 a 2024 coordenei na Universidade de Colônia [um projeto de pesquisa financiado pela DFG](/pt/projects/dfg/),dedicado ao método crítico de Mário de Andrade, Antonio Candido e Roberto Schwarz. Interessava-me entender como se constituiu no Brasil uma crítica que lê forma literária como processo social. Do projeto resultaram a edição alemã de *Um mestre na periferia do capitalismo*, de Roberto Schwarz, que organizei, e o volume *Roberto Schwarz Beyond Borders*, que coorganizei.
 
-Desse trabalho nasceu, por sua vez, minha dedicação ao teórico da literatura Anatol Rosenfeld: formado em Berlim, tornou-se em São Paulo figura central da crítica brasileira. Releio-o em perspectiva comparatista, a partir de seus arquivos na Casa do Povo, em São Paulo, e na Alemanha. Foi nesse percurso que descobri uma colega de Rosenfeld: a socióloga alemã Irmgard Lang, uma pesquisadora de temas brasileiros até então inteiramente ignorada pela pesquisa. Sua trajetória e sua obra, pude reconstituí-las pela primeira vez no Arquivo da Universidade de Mainz e no Bundesarchiv de Koblenz.
+Desse trabalho nasceu, por sua vez, minha dedicação ao teórico da literatura [Anatol Rosenfeld](/pt/projects/rosenfeld/): formado em Berlim, tornou-se em São Paulo figura central da crítica brasileira. Releio-o em perspectiva comparatista, a partir de seus arquivos na Casa do Povo, em São Paulo, e na Alemanha. Nesses arquivos localizei textos dos seus anos em Berlim. Foi nesse percurso que descobri uma colega de Rosenfeld: a socióloga alemã Irmgard Lang, uma pesquisadora de temas brasileiros até então inteiramente ignorada pela pesquisa. Sua trajetória e sua obra, pude reconstituí-las pela primeira vez no Arquivo da Universidade de Mainz e no Bundesarchiv de Koblenz.
 
 [Meu doutorado](/pt/projects/wolf/) investiga o projeto político-literário do romanista vienense Ferdinand Wolf, cujo *Le Brésil littéraire*, de 1863, é a primeira história da literatura brasileira: escrita em alemão, impressa em francês. Em Wolfenbüttel, Viena e Rio de Janeiro localizei e editei os documentos de sua gênese. Eles desmentem o consenso brasileiro de que o livro teria sido encomenda de Pedro II, e mostram em seu lugar a incorporação da literatura brasileira ao projeto habsburgo de expansão colonial.
 
