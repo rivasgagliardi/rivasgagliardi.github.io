@@ -29,6 +29,10 @@ document.addEventListener('DOMContentLoaded', function () {
 </div>
 <h2 class="section-label">Research projects</h2>
 <div class="projects-grid">
+    <div class="card">
+    <a href="/en/projects/rosenfeld/"><h3>Anatol Rosenfeld’s Berlin Years</h3></a>
+    <p>Since 2023</p>
+  </div>
   <div class="card">
     <a href="/en/projects/dfg/"><h3>New Perspectives on Postcolonial Theory</h3></a>
     <p>University of Cologne, 2021–2024 · Funded by the DFG (German Research Foundation), Eigene Stelle — own position · <a href="https://gepris.dfg.de/gepris/projekt/459579268">GEPRIS</a></p>
