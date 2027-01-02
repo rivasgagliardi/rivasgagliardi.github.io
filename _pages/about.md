@@ -76,6 +76,13 @@ h2:has(> a[href="/news/"])::before {
 document.addEventListener('DOMContentLoaded', function () {
   setupAboutColumns();
   insertLangSwitcher('/', '/pt/', '/en/', 'de');
+    document.querySelectorAll('.news-title').forEach(function (a) {
+    if (a.textContent.indexOf('Folha de S.Paulo') !== -1) {
+      var s = document.createElement('span');
+      s.innerHTML = a.textContent.replace('Folha de S.Paulo, Ilustríssima', '<a href="https://www1.folha.uol.com.br/ilustrissima/2026/12/texto-de-anatol-rosenfeld-inedito-em-portugues-reflete-ascensao-nazista.shtml" target="_blank" rel="noopener">Folha de S.Paulo, Ilustríssima</a>');
+      a.replaceWith(s);
+    }
+  });
   var monthMapDe = {Jan:'Januar', Feb:'Februar', Mar:'März', Apr:'April', May:'Mai', Jun:'Juni', Jul:'Juli', Aug:'August', Sep:'September', Oct:'Oktober', Nov:'November', Dec:'Dezember'};
   document.querySelectorAll('.news th').forEach(function (th) {
     var m = th.textContent.trim().match(/^([A-Za-z]{3})\s+(\d{1,2}),\s+(\d{4})$/);
@@ -92,7 +99,7 @@ Mein Habilitationsprojekt trägt den Arbeitstitel [*Hardiesse, libertà, licenci
 
 Von 2021 bis 2024 leitete ich an der Universität zu Köln [ein von der DFG gefördertes Forschungsprojekt](/projects/2_dfg/) auf [eigener Stelle](https://gepris.dfg.de/gepris/projekt/459579268), das der kritischen Methode von Mário de Andrade, Antonio Candido und Roberto Schwarz galt. Mich interessierte, wie in Brasilien eine Kritik entstanden ist, die die literarische Form als gesellschaftlichen Prozess liest. Aus dem Projekt sind die von mir herausgegebene deutsche Ausgabe von Roberto Schwarz' *Ein Meister an der Peripherie des Kapitalismus* und der von mir mitherausgegebene Band *Roberto Schwarz Beyond Borders* hervorgegangen.
 
-Aus dieser Arbeit wiederum ist meine Beschäftigung mit dem Literaturwissenschaftler Anatol Rosenfeld erwachsen: in Berlin ausgebildet, wurde er in São Paulo zu einer zentralen Figur der brasilianischen Kritik. Ich lese ihn aus komparatistischer Perspektive neu, auf der Grundlage seiner Archive in der Casa do Povo in São Paulo und in Deutschland. Auf diesem Weg habe ich eine Kollegin Rosenfelds entdeckt: die deutsche Soziologin Irmgard Lang, eine von der Forschung bis dahin vollständig übergangene Brasilienforscherin. Ihren Werdegang und ihr Werk konnte ich im Universitätsarchiv Mainz und im Bundesarchiv Koblenz erstmals rekonstruieren.
+Aus dieser Arbeit wiederum ist meine Beschäftigung mit dem Literaturwissenschaftler [Anatol Rosenfeld](/projects/6_rosenfeld/) erwachsen: in Berlin ausgebildet, wurde er in São Paulo zu einer zentralen Figur der brasilianischen Kritik. Ich lese ihn aus komparatistischer Perspektive neu, auf der Grundlage seiner Archive in der Casa do Povo in São Paulo und in Deutschland. In diesen Archiven habe ich Texte aus seiner Berliner Zeit aufgefunden. Auf diesem Weg habe ich eine Kollegin Rosenfelds entdeckt: die deutsche Soziologin Irmgard Lang, eine von der Forschung bis dahin vollständig übergangene Brasilienforscherin. Ihren Werdegang und ihr Werk konnte ich im Universitätsarchiv Mainz und im Bundesarchiv Koblenz erstmals rekonstruieren.
 
 [Meine Promotion](/projects/3_wolf/) untersucht das literaturpolitische Projekt des Wiener Romanisten Ferdinand Wolf, dessen *Le Brésil littéraire* 1863 als erste Geschichte der brasilianischen Literatur erschien: auf Deutsch verfasst, auf Französisch gedruckt. In Wolfenbüttel, Wien und Rio de Janeiro habe ich die Dokumente zu seiner Entstehung aufgefunden und ediert. Sie widerlegen den brasilianischen Konsens, das Buch sei eine Auftragsarbeit Kaiser Pedros II. gewesen, und zeigen stattdessen, wie die brasilianische Literatur in das habsburgische Projekt kolonialer Expansion eingegliedert wird.
 
